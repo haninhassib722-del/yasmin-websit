@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>birth bay</title>
+</head>
+<body>
+
+<div class="overlay">
+
+  <!-- الظرف -->
+  <div class="envelope" onclick="openLetter()"></div>
+
+  <!-- الرسالة -->
+  <div class="message" id="message">
+<h3> <i>ياسمين…
+مش عارفة أبدأ كلامي ازاي، لأن مهما كتبت مش هعرف أوصف مكانتك عندي بجد.
+إنتي مش بس صاحبتي… إنتي الأمان، وإنتي الراحة، وإنتي الحتة الحلوة اللي في أيامي.
+
+كل ذكرى بينا محفورة جوايا…
+ضحكتنا اللي من غير سبب، كلامنا اللي بيطول بالساعات،
+وحتى زعلنا من بعض… عمره ما كان بيكمل يوم،
+لأن ببساطة إحنا أقوى من أي حاجة تزعلنا.
+
+إنتي الشخص اللي لما الدنيا بتضيق بيا…
+بجري أحكيله من غير ما أفكر،
+وعارفة إنك هتسمعيني وتفهميني حتى لو معرفتش أشرح.
+
+وجودك في حياتي نعمة كبيرة أوي،
+نعمة بحمد ربنا عليها في كل وقت،
+لأن مش سهل حد يلاقي روح شبهه كده.
+
+نفسي أفضل أشوفك دايمًا مبسوطة وناجحة،
+وكل أحلامك بتتحقق واحدة واحدة،
+ونفضل سوا نعدي كل مرحلة في حياتنا إيد في إيد.
+
+ومهما الأيام لفت بينا،
+ومهما كبرنا واتشغلنا…
+أوعدك إن مكانك عندي عمره ما هيتغير.
+
+هتفضلي صاحبتي، وسندي، وضهري،
+والبنت اللي بعتبرها أختي اللي مجبتهاش أمي 🤍
+
+كل سنة وانتي طيبة يا أجمل ياسمين في حياتي 🌸
+وكل سنة وضحكتك منورة دنيتي…
+وكل سنة وإنتي معايا وقريبة من قلبي كده دايمًا 🎂💖
+
+بحبك أوي… أكتر ما الكلام نفسه يقدر يوصف 💌
+ </i></h3>
+  </div>
+
+  <!-- الصور -->
+  <div class="gallery" id="gallery">
+    <div class="card"><img src=".//img/1.jpg"></div>
+    <div class="card"><img src=".//img/2.jpg"></div>
+    <div class="card"><img src=".//img/3.jpg"></div>
+    <div class="card"><img src=".//img/4.jpg"></div>
+    <div class="card"><img src=".//img/5.jpg"></div>
+    <div class="card"><img src=".//img/6.jpg"></div>
+    <div class="card"><img src=".//img/7.jpg"></div>
+    <div class="card"><img src=".//img/8.jpg"></div>
+    <div class="card"><img src=".//img/9.jpg"></div>
+    <div class="card"><img src=".//img/10.jpg"></div>
+    <div class="card"><img src=".//img/1.jpg"></div>
+</div>
+    <!-- فيديوهات -->
+    <div class="card">
+      <video controls src=".//img/IMG_5596.MP4"></video>
+    </div>
+
+    <div class="card">
+      <video controls src=".//img/IMG_5597.MP4"></video>
+    </div>
+
+    <div class="card">
+      <video controls src=".//img/IMG_5598.MP4"></video>
+  </div>
+<div>
+    <video controls src=".//img/IMG_5617.MP4"></video>
+</div>
+<audio class="A"      controls       src=".//img/Kol.Sana-Mahmoud.EL3esaly-MaTb3aa.Com (1).mp3"> song</audio>
+
+
+<!-- الأغنية -->
+ <div class="music-player" onclick="toggleMusic()">
+    <svg viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
+<audio controls id="song" src=".//img/Kol.Sana-Mahmoud.EL3esaly-MaTb3aa.Com (1).mp3 (1).mp3 (1).mp3"></audio>
+</div>
+<script>
+
+/* فتح الظرف */
+function openLetter(){
+  document.getElementById("message").style.display="block";
+  document.getElementById("gallery").style.display="flex";
+  document.getElementById("song").play(song);
+}
+
+/* نجوم نازلة */
+function createStar(){
+  const star=document.createElement("div");
+  star.className="star";
+  star.style.left=Math.random()*100+"vw";
+  star.style.animationDuration=(2+Math.random()*3)+"s";
+  document.body.appendChild(star);
+
+  setTimeout(()=>{
+    star.remove();
+  },5000);
+}
+
+setInterval(createStar,200);
+
+</script>
+
+</body>
+</html>
+
+
